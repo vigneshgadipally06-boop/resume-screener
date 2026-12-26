@@ -59,6 +59,9 @@ Launch the app
 PowerShell
 -> streamlit run app.py
 
+Live website :
+https://resume-screener-uikemqbnddsghnlknytebw.streamlit.app/
+
 # 👤 Author
 # Gadipally Vignesh
 
